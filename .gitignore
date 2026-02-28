@@ -1,0 +1,12 @@
+# Binaries
+producer
+mapreduce
+
+# Pipes
+testpipe
+
+# Object files
+*.o
+
+# Documentation temp files
+~$*
